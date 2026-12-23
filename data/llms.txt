@@ -1,5 +1,5 @@
 # Active Security Exploits & Zero-Day Wire
-> Last updated: 2026-12-23T05:42:21.919052+00:00 | Source: CISA KEV Catalog
+> Last updated: 2026-12-23T13:30:02.484391+00:00 | Source: CISA KEV Catalog
 
 ## Critical Active Exploits in the Wild
 - **[CVE-2020-29583] Zyxel - Multiple Products**
